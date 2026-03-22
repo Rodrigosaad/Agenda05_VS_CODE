@@ -1,4 +1,4 @@
-# Consumo Energético.
+# Consumo Energético
 •    Objetivo do programa é auxiliar no dia a dia para termos uma base de gastos.
 
 •    Linguagem usada (Python).
