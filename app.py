@@ -1,5 +1,5 @@
 # Programa de cálculo de média de notas
-# Autor:
+# Autor: Rodrigo
 # Entrada
 nome = input("Digite seu produto: ")
 potencia = float(input("Digite a potência em (W): "))
